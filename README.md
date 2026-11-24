@@ -70,16 +70,15 @@ Prefer to do it yourself? The two commands are in [Install](#install) below.
 
 ## What you see
 
-The everyday view, the lower of the two images above: the pill sits under the
-composer and shows, left to right, the OpenCode Go allowance windows and then one
-cost reading per currency the chat used.
+The pill sits under the composer and shows, left to right, the OpenCode Go
+allowance windows and then one cost reading per currency the chat used.
 
-Click the pill for the panel, the upper image: the allowance windows with their
-reset countdowns, per-1K and per-1M rates, this chat versus its subagent sessions,
-requests, uncached and cache-hit input, output, the cache-hit rate, cache saved,
-the peak/off-peak split, and one row per model. The allowance section appears
-only for a chat that used OpenCode Go, and every currency the chat billed gets its
-own section.
+Click the pill for the panel: the allowance windows with their reset countdowns,
+per-1K and per-1M rates, this chat versus its subagent sessions, requests,
+uncached and cache-hit input, output, the cache-hit rate, cache saved, the
+peak/off-peak split, and one row per model. The allowance section appears only for
+a chat that used OpenCode Go, and every currency the chat billed gets its own
+section.
 
 ## Install
 
