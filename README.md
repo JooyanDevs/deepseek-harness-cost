@@ -18,9 +18,6 @@ A chat that used both providers shows both currencies side by side instead of
 converting one into the other. A chat on a provider with no price card shows no
 money and reports the excluded requests in the panel.
 
-<sub>Sample values. The pill reads, left to right: allowance windows, then one
-cost reading per currency the chat used.</sub>
-
 ## Install with your AI
 
 Copy the prompt below into Claude, Codex, Cursor, or any agent that can run
@@ -73,15 +70,16 @@ Prefer to do it yourself? The two commands are in [Install](#install) below.
 
 ## What you see
 
-Click the pill for the full reading. The panel that opens shows the allowance
-windows with their reset countdowns and the cost of the chat: per 1K and per 1M
-tokens, this chat versus its subagent sessions, requests, uncached and cache-hit
-input, output, the cache-hit rate, cache saved, the peak/off-peak split, and one
-row per model.
+The everyday view: the pill sits under the composer and shows, left to right, the
+OpenCode Go allowance windows and then one cost reading per currency the chat
+used.
 
-<sub>A real capture from one OpenCode Go session; the amounts are that session's.
-The allowance section appears only for a chat that used OpenCode Go, and every
-currency the chat billed gets its own section.</sub>
+Click the pill for the panel at the top of this page: the allowance windows with
+their reset countdowns, per-1K and per-1M rates, this chat versus its subagent
+sessions, requests, uncached and cache-hit input, output, the cache-hit rate,
+cache saved, the peak/off-peak split, and one row per model. The allowance
+section appears only for a chat that used OpenCode Go, and every currency the
+chat billed gets its own section.
 
 ## Install
 
